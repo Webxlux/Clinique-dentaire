@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinique Dentaire Meyrin - Votre santé dentaire à Genève</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: ["class"],
+        theme: {
+          container: {
+            center: true,
+            padding: "2rem",
+            screens: {
+              "2xl": "1400px",
+            },
+          },
+          extend: {
+            colors: {
+              border: "hsl(214.3, 31.8%, 91.4%)",
+              input: "hsl(214.3, 31.8%, 91.4%)",
+              ring: "#0047AB",
+              background: "#ffffff",
+              foreground: "#0f1923",
+              primary: {
+                DEFAULT: "#001f3d",
+                foreground: "#ffffff",
+                dark: "#001529",
+                vibrant: "#0047AB",
+              },
+              secondary: {
+                DEFAULT: "#f5f7f8",
+                foreground: "#0f1923",
+              },
+              destructive: {
+                DEFAULT: "#e11d48",
+                foreground: "#ffffff",
+              },
+              muted: {
+                DEFAULT: "#f5f7f8",
+                foreground: "#64748b",
+              },
+              accent: {
+                DEFAULT: "#f0f7ff",
+                foreground: "#0047AB",
+              },
+              "background-light": "#f8fafc",
+              "background-dark": "#0f1923",
+            },
+            borderRadius: {
+              lg: "1rem",
+              md: "0.75rem",
+              sm: "0.5rem",
+            },
+            fontFamily: {
+              sans: ['Manrope', 'sans-serif'],
+              display: ['Manrope', 'sans-serif'],
+            },
+            boxShadow: {
+              'vibrant': '0 10px 15px -3px rgba(0, 71, 171, 0.2), 0 4px 6px -4px rgba(0, 71, 171, 0.1)',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Manrope', sans-serif;
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+      }
+      .scroll-smooth {
+        scroll-behavior: smooth;
+      }
+      button, a.btn {
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.23.0?external=react,react-dom",
+    "lucide-react": "https://esm.sh/lucide-react@0.378.0?external=react,react-dom",
+    "framer-motion": "https://esm.sh/framer-motion@11.0.28?external=react,react-dom",
+    "gsap": "https://esm.sh/gsap@3.12.5",
+    "gsap/ScrollTrigger": "https://esm.sh/gsap@3.12.5/ScrollTrigger",
+    "clsx": "https://esm.sh/clsx",
+    "tailwind-merge": "https://esm.sh/tailwind-merge",
+    "@radix-ui/react-slot": "https://esm.sh/@radix-ui/react-slot@1.0.2?external=react,react-dom",
+    "class-variance-authority": "https://esm.sh/class-variance-authority",
+    "gsap/": "https://esm.sh/gsap@^3.14.2/"
+  }
+}
+</script>
+</head>
+  <body class="bg-white text-primary font-display antialiased selection:bg-primary/20">
+    <div id="root"></div>
+  </body>
+</html>
